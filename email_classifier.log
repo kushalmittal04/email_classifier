@@ -1,0 +1,55 @@
+2025-09-03 02:48:21,641 - INFO - file_cache is only supported with oauth2client<4.0.0
+2025-09-03 02:48:21,645 - INFO - Fetching emails with query: after:2025/09/02 before:2025/09/03
+2025-09-03 02:48:22,561 - INFO - Estimated emails to fetch: 201
+2025-09-03 02:48:25,818 - INFO - Total emails fetched within range: 1
+2025-09-03 02:48:25,822 - INFO - Successfully exported 1 emails to I:\nic_email_project\data\emails_20250902_0000_to_20250902_1600.csv
+2025-09-03 02:48:26,066 - INFO - Using device: CPU
+2025-09-03 02:48:27,416 - INFO - Loaded 1 emails from I:\nic_email_project\data\emails_20250902_0000_to_20250902_1600.csv
+2025-09-03 02:48:27,417 - INFO - Using full body text for processing
+2025-09-03 02:48:29,967 - INFO - Classifying 1 emails with sufficient text
+2025-09-03 02:49:41,921 - INFO - Labeled file saved as I:\nic_email_project\data\labeled_emails_20250902_0000_to_20250902_1600.csv
+2025-09-03 02:49:57,079 - INFO - file_cache is only supported with oauth2client<4.0.0
+2025-09-03 02:51:24,602 - INFO - file_cache is only supported with oauth2client<4.0.0
+2025-09-03 02:51:24,605 - INFO - Fetching emails with query: after:2025/09/02 before:2025/09/03
+2025-09-03 02:51:25,514 - INFO - Estimated emails to fetch: 201
+2025-09-03 02:51:28,008 - INFO - Total emails fetched within range: 1
+2025-09-03 02:51:28,016 - INFO - Successfully exported 1 emails to I:\nic_email_project\data\emails_20250902_1700_to_20250902_1755.csv
+2025-09-03 02:51:28,258 - INFO - Using device: CPU
+2025-09-03 02:51:29,522 - INFO - Loaded 1 emails from I:\nic_email_project\data\emails_20250902_1700_to_20250902_1755.csv
+2025-09-03 02:51:29,523 - INFO - Using full body text for processing
+2025-09-03 02:51:31,988 - INFO - Classifying 1 emails with sufficient text
+2025-09-03 02:52:53,077 - INFO - Labeled file saved as I:\nic_email_project\data\labeled_emails_20250902_1700_to_20250902_1755.csv
+2025-09-03 02:52:57,678 - INFO - file_cache is only supported with oauth2client<4.0.0
+2025-09-03 11:04:05,210 - INFO - file_cache is only supported with oauth2client<4.0.0
+2025-09-03 11:04:05,337 - INFO - Fetching emails with query: after:2025/09/03 before:2025/09/04
+2025-09-03 11:04:06,367 - INFO - Estimated emails to fetch: 201
+2025-09-03 11:04:07,343 - INFO - Total emails fetched within range: 1
+2025-09-03 11:04:07,398 - INFO - Successfully exported 1 emails to I:\nic_email_project\data\emails_20250903_0000_to_20250903_2359.csv
+2025-09-03 11:04:08,064 - INFO - Using device: CPU
+2025-09-03 11:04:12,037 - INFO - Loaded 1 emails from I:\nic_email_project\data\emails_20250903_0000_to_20250903_2359.csv
+2025-09-03 11:04:12,135 - INFO - Using full body text for processing
+2025-09-03 11:04:16,259 - INFO - Classifying 1 emails with sufficient text
+2025-09-03 11:06:16,499 - INFO - Labeled file saved as I:\nic_email_project\data\labeled_emails_20250903_0000_to_20250903_2359.csv
+2025-09-03 11:07:26,752 - INFO - file_cache is only supported with oauth2client<4.0.0
+2025-09-15 13:20:40,200 - INFO - file_cache is only supported with oauth2client<4.0.0
+2025-09-15 13:20:40,266 - INFO - Fetching emails with query: after:2025/09/14 before:2025/09/16
+2025-09-15 13:20:41,579 - INFO - Estimated emails to fetch: 201
+2025-09-15 13:20:43,212 - INFO - Total emails fetched within range: 1
+2025-09-15 13:20:43,215 - INFO - Successfully exported 1 emails to I:\nic_email_project\data\emails_20250914_1600_to_20250915_2359.csv
+2025-09-15 13:20:43,845 - INFO - Using device: CPU
+2025-09-15 13:20:47,829 - INFO - Loaded 1 emails from I:\nic_email_project\data\emails_20250914_1600_to_20250915_2359.csv
+2025-09-15 13:20:47,902 - INFO - Using full body text for processing
+2025-09-15 13:20:50,410 - INFO - Classifying 1 emails with sufficient text
+2025-09-15 13:22:34,209 - INFO - Labeled file saved as I:\nic_email_project\data\labeled_emails_20250914_1600_to_20250915_2359.csv
+2025-09-15 13:23:08,212 - INFO - file_cache is only supported with oauth2client<4.0.0
+2025-09-20 00:14:02,106 - INFO - file_cache is only supported with oauth2client<4.0.0
+2025-09-20 00:14:02,158 - INFO - Fetching emails with query: after:2025/09/19 before:2025/09/20
+2025-09-20 00:14:02,998 - INFO - Estimated emails to fetch: 201
+2025-09-20 00:14:03,836 - INFO - Total emails fetched within range: 1
+2025-09-20 00:14:03,875 - INFO - Successfully exported 1 emails to I:\A2Z Read Projects\email_classifier\data\emails_20250919_0000_to_20250919_2359.csv
+2025-09-20 00:14:05,171 - INFO - Using device: CPU
+2025-09-20 00:14:09,556 - INFO - Loaded 1 emails from I:\A2Z Read Projects\email_classifier\data\emails_20250919_0000_to_20250919_2359.csv
+2025-09-20 00:14:09,647 - INFO - Using full body text for processing
+2025-09-20 00:14:12,818 - INFO - Classifying 1 emails with sufficient text
+2025-09-20 00:15:30,093 - INFO - Labeled file saved as I:\A2Z Read Projects\email_classifier\data\labeled_emails_20250919_0000_to_20250919_2359.csv
+2025-09-20 00:15:38,061 - INFO - file_cache is only supported with oauth2client<4.0.0
